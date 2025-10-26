@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khyati Pandey - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Dark Theme & Modern Styles --- */
+        :root {
+            --primary-color: #00bcd4;
+            --dark-bg: #121212;
+            --dark-card: #1e1e1e;
+            --light-text: #e0e0e0;
+            --secondary-text: #b0b0b0;
+            --accent-color: #00bcd4;
+        }* { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--dark-bg); color: var(--light-text); line-height: 1.6; }
+    a { text-decoration: none; color: var(--accent-color); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+
+    /* Header */
+    header { position: sticky; top: 0; background: var(--dark-bg); z-index: 100; border-bottom: 1px solid #2a2a2a; }
+    header nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; }
+    header .logo { font-size: 1.5rem; font-weight: bold; color: var(--accent-color); }
+    .nav-links { display: flex; list-style: none; }
+    .nav-links li { margin-left: 1.5rem; }
+    .nav-links a { font-weight: 500; transition: color 0.3s ease; }
+    .nav-links a:hover { color: var(--primary-color); }
+
+    /* Hero */
+    #hero { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+    #hero h1 { font-size: 3rem; color: var(--accent-color); }
+    #hero .headline { font-size: 1.5rem; color: var(--secondary-text); margin-bottom: 2rem; }
+    .cta-button { background: var(--accent-color); color: #121212; padding: 0.75rem 1.5rem; border-radius: 5px; font-weight: bold; transition: transform 0.3s ease; }
+    .cta-button:hover { transform: scale(1.05); }
+
+    /* Sections */
+    section { padding: 4rem 0; }
+    h2 { font-size: 2rem; color: var(--accent-color); text-align: center; margin-bottom: 2rem; }
+    p { text-align: center; color: var(--secondary-text); max-width: 800px; margin: 0 auto; margin-bottom: 1rem; }
+
+    /* Projects */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .project-card { background: var(--dark-card); border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.5); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.7); }
+    .project-card img { width: 100%; }
+    .project-card h3 { padding: 1rem; color: var(--accent-color); }
+    .project-card p { padding: 0 1rem 1rem 1rem; color: var(--secondary-text); }
+    .project-card .project-link { display: block; padding: 0 1rem 1rem 1rem; font-weight: bold; color: var(--primary-color); }
+
+    /* Skills */
+    .skills-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 800px; margin: 0 auto; }
+    .skills-list li { background: var(--dark-card); color: var(--light-text); padding: 0.75rem 1.5rem; border-radius: 25px; font-weight: 500; transition: transform 0.3s ease; }
+    .skills-list li:hover { transform: scale(1.05); }
+
+    /* Contact */
+    #contact .social-links a { margin: 0 1rem; color: var(--light-text); transition: color 0.3s ease; }
+    #contact .social-links a:hover { color: var(--accent-color); }
+
+    /* Footer */
+    footer { text-align: center; padding: 2rem 0; background: #1b1b1b; color: var(--secondary-text); }
+
+    /* Responsive */
+    @media(max-width: 768px) { #hero h1 { font-size: 2.5rem; } h2 { font-size: 1.8rem; } header nav { flex-direction: column; } header .logo { margin-bottom: 0.5rem; } .nav-links li { margin: 0 0.5rem; } }
+</style>
+
+</head>
+<body><header>
+    <nav class="container">
+        <div class="logo">Khyati Pandey</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="hero" class="container">
+        <h1>Hi, I'm Khyati Pandey</h1>
+        <p class="headline">Frontend Web Developer | React & JavaScript Enthusiast</p>
+        <a href="#projects" class="cta-button">View My Work</a>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p>I’m a passionate web developer specializing in creating responsive, user-friendly interfaces using React, JavaScript, and modern CSS. I love building clean, functional websites that leave a lasting impression.</p>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250/333/eee?text=Project+1" alt="Project 1 Screenshot">
+                <h3>Project One</h3>
+                <p>Responsive e-commerce UI built with React and Tailwind CSS.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250/555/eee?text=Project+2" alt="Project 2 Screenshot">
+                <h3>Project Two</h3>
+                <p>Admin dashboard with charts and filters using React and Recharts.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x250/444/eee?text=Project+3" alt="Project 3 Screenshot">
+                <h3>Project Three</h3>
+                <p>Portfolio website with interactive UI and dark mode toggle.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>My Skills</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS / Tailwind</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>UI/UX Design</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Get In Touch</h2>
+        <p>I'm always open to discussing new projects or opportunities. Feel free to reach out!</p>
+        <a href="mailto:your-email@example.com" class="cta-button">Email Me</a>
+        <div class="social-links">
+            <a href="#" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">GitHub</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Khyati Pandey. All rights reserved.</p>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const navLinks = document.querySelectorAll('.nav-links a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = e.currentTarget.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const topOffset = targetElement.offsetTop;
+                    window.scrollTo({ top: topOffset - 70, behavior: 'smooth' });
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
